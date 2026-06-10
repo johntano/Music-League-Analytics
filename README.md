@@ -28,3 +28,7 @@ By turning league data into meaningful analytics, the project enhances the Music
 ### Future Enhancements
 
 Enclosed in this project file are spotify API connectivity capabilities. Since Music League is accessed through Spotify, each song submission has an associated Spotify link which can be used to call Spotify's API for additional information about a particular song. This will expand the insights provided in this project as the program will not be just limited to the data provided by Music League. The insights generated from this API is still a work in progress, but this program does contain the foundations for building the rest of this capability.
+
+### Presentation
+
+A slide deck was presented (in front of my friends) highlighting my key findings and you can find that here. (https://docs.google.com/presentation/d/1rD2N1BdKmymqeAyxIHeCwe_6vIlRa3SiW0QdOvhIvlM/edit?usp=sharing). Some data visualizations were provided as well such as an animiated leaderboard (https://public.flourish.studio/visualisation/23473148/) and an animated line chart of players' ranking histories (https://public.flourish.studio/visualisation/23473807/). In the slide deck is a matrix visualizing where votes were distributed. With voting being anonymus throughout the season, this visual mapped where every vote went so players can track who voted for them the most and who they voted for the most.
